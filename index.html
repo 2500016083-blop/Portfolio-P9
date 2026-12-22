@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -31,14 +31,14 @@
 
         <!-- Menu Desktop -->
         <div class="hidden md:flex items-center gap-8">
-            <a href="#home" class="text-gray-600 hover:text-primary transition">Home</a>
-            <a href="#features" class="text-gray-600 hover:text-primary transition">About Me</a>
-            <a href="#projects" class="text-gray-600 hover:text-primary transition">Project</a>
-            <a href="#contact" class="text-gray-600 hover:text-primary transition">Contact</a>
+            <a href="#home" class="text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">Home</a>
+            <a href="#about" class="text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">About Me</a>
+            <a href="#projects" class="text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">Project</a>
+            <a href="#contact" class="text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">Contact</a>
         </div>
 
         <!-- Hamburger Button (Mobile) -->
-        <button id="menu-toggle" class="md:hidden text-gray-600">
+        <button id="menu-toggle" aria-label="Buka menu navigasi" class="md:hidden text-gray-600 focus:ring-2 active:scale-95 transition">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
             </svg>
@@ -47,21 +47,21 @@
 
         <!-- Menu Mobile -->
         <div id="mobile-menu" class="hidden md:hidden pb-4">
-        <a href="#home" class="block py-2 text-gray-600 hover:text-primary">Home</a>
-        <a href="#features" class="block py-2 text-gray-600 hover:text-primary">About Me</a>
-        <a href="#projects" class="block py-2 text-gray-600 hover:text-primary">Project</a>
-        <a href="#contact" class="block py-2 text-gray-600 hover:text-primary">Contact</a>
+        <a href="#home" class="block py-2 text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">Home</a>
+        <a href="#about" class="block py-2 text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">About Me</a>
+        <a href="#projects" class="block py-2 text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">Project</a>
+        <a href="#contact" class="block py-2 text-gray-600 hover:text-primary focus:ring-2 active:scale-95 transition">Contact</a>
         </div>
     </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="bg-gradient-to-br from-blue-600 to-purple-700 text-white">
+    <section id="home" class="scroll-mt-16 bg-gradient-to-br from-blue-600 to-purple-700 text-white">
     <div class="container mx-auto px-4 py-20 md:py-32">
         <div class="flex flex-col md:flex-row items-center gap-12">
         
         <!-- Teks Hero -->
-        <div class="flex-1 text-center md:text-left">
+        <div class="flex-1 text-center md:text-left md:ml-12">
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
             Ibnu Umar <span class="text-yellow-300">Assyafi</span>
             </h1>
@@ -69,10 +69,10 @@
             Mahasiswa Program Studi Sistem Informasi Universitas Ahmad Dahlan dengan 5 tahun pengalaman di bidang desain web.
             </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-            <a href="#" class="bg-yellow-400 text-gray-900 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+            <a href="#projects" class="bg-yellow-400 text-gray-900 px-8 py-3 rounded-lg font-semibold hover:bg-yellow-300 focus:ring-2 active:scale-95 transition">
                 Project
             </a>
-            <a href="#" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-700 transition">
+            <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-700 focus:ring-2 active:scale-95 transition">
                 Call Me
             </a>
             </div>
@@ -88,8 +88,8 @@
     </div>
     </section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-16 md:py-24">
+    <!-- About Section -->
+    <section id="about" class="scroll-mt-16 py-16 md:py-24">
     <div class="container mx-auto px-4">
     
     <!-- Header Section -->
@@ -132,7 +132,6 @@
                     hal baru merupakan bagian penting untuk
                     mengembangkan kemampuan diri.
                 </p>
-
             </div>
 
             <!-- Kolom Skills -->
@@ -185,7 +184,7 @@
     </section>
     
     <!-- Projects Section -->
-    <section id="projects" class="bg-gray-100 py-16 md:py-24">
+    <section id="projects" class="scroll-mt-16 bg-gray-100 py-16 md:py-24">
         <div class="container mx-auto px-4">
 
             <!-- Header Section -->
@@ -225,7 +224,7 @@
                         <a href="#"
                             class="inline-block bg-primary text-white
                                 px-5 py-2 rounded-lg font-semibold
-                                hover:bg-secondary transition">
+                                hover:bg-secondary focus:ring-2 active:scale-95 transition">
                             Lihat Detail
                         </a>
                     </div>
@@ -253,7 +252,7 @@
                         <a href="#"
                             class="inline-block bg-primary text-white
                                 px-5 py-2 rounded-lg font-semibold
-                                hover:bg-secondary transition">
+                                hover:bg-secondary focus:ring-2 active:scale-95 transition">
                             Lihat Detail
                         </a>
                     </div>
@@ -281,7 +280,7 @@
                         <a href="#"
                             class="inline-block bg-primary text-white
                                 px-5 py-2 rounded-lg font-semibold
-                                hover:bg-secondary transition">
+                                hover:bg-secondary focus:ring-2 active:scale-95 transition">
                             Lihat Detail
                         </a>
                     </div>
@@ -291,7 +290,7 @@
     </section>
 
     <!-- Footer -->
-    <footer id="contact" class="bg-gray-900 text-white">
+    <footer id="contact" class="scroll-mt-16 bg-gray-900 text-white">
         <div class="container mx-auto px-4 py-12">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
 
@@ -307,10 +306,10 @@
                 <div>
                     <h3 class="text-xl font-bold mb-5">Quick Links</h3>
                     <ul class="space-y-3">
-                        <li><a href="#home" class="text-gray-400 hover:text-white transition">Home</a></li>
-                        <li><a href="#features" class="text-gray-400 hover:text-white transition">About Me</a></li>
-                        <li><a href="#projects" class="text-gray-400 hover:text-white transition">Projects</a></li>
-                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                        <li><a href="#home" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">About Me</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">Projects</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">Contact</a></li>
                     </ul>
                 </div>
 
@@ -318,9 +317,9 @@
                 <div>
                     <h3 class="text-xl font-bold mb-5">Social Media</h3>
                     <ul class="space-y-3">
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">Instagram</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">LinkedIn</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">GitHub</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">Instagram</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">LinkedIn</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white focus:ring-2 active:scale-95 transition">GitHub</a></li>
                     </ul>
                 </div>
 
@@ -328,7 +327,7 @@
 
             <div class="border-t border-gray-700 mt-10 pt-6 text-center">
                 <p class="text-gray-400 text-sm">
-                    &copy; 2026 Rasyaa. All Rights Reserved.
+                    &copy; 2026 Portfolio Rasyaa.
                 </p>
             </div>
         </div>
@@ -341,6 +340,12 @@
 
         menuToggle.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
         });
     </script>
 </body>
